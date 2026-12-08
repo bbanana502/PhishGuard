@@ -1,0 +1,11 @@
+# 수업 가상환경(~/projects/ai-modeling/.venv, Python 3.12.10)에 실제 설치된 버전과 똑같이 맞춤
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.11.2
+seaborn==0.13.2
+xgboost==3.2.0
+lightgbm==4.7.0
+shap==0.51.0
+imbalanced-learn==0.14.2
