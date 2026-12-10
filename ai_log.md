@@ -44,3 +44,4 @@
 | 2026-12-08 | 5차시: 최종 판정 — XGBoost 로 Test 1회 채점 | Test Precision@K 약 90% | 사용자 "최종 판정" 지시 후 1회 실행(11_final_test.py, test.csv 를 읽는 유일한 파일). Test Precision@K 1.0000 (상위 343개 중 피싱 343개), Recall@K 0.5804, AUC 0.9948. 기준 0.5: 맞힌 피싱 563 / FN 28 / FP 10 / 맞힌 정상 544. 예상 90%보다 높음. Valid(1.000, AUC 0.9943)와 거의 같아 처음 보는 데이터에서도 성능 유지 | |
 | 2026-12-08 | 최종 판정을 사용자가 해야 하는 이유 질문 | (코드 실행 없음) | 설명만 함 | |
 | 2026-12-08 | 최종 판정 결과 커밋·푸시 | (코드 실행 없음) | 11_final_test.py·ai_log.md 커밋 후 푸시 | |
+| 2026-12-10 | 작업 복기, 파일 이름을 차시별로 정리 | (코드 실행 없음 — 파일 이름만 바꿈) | 사용자 선택: 폴더 없이 이름 앞에 차시 붙이기. 02_clean.py→s2_clean.py … 11_final_test.py→s5_final_test.py, topic_card.md→s1_, data_card.md·features.md→s2_. 코드 첫 줄 주석·data_card·features·.gitignore 안의 옛 이름도 바꿈(이 표의 예전 줄은 그때 이름 그대로 둠). 실험 재실행 없이 문법 검사만 통과 | |

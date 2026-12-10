@@ -1,4 +1,4 @@
-# 03_split.py — clean.csv 를 Train / Valid / Test = 6 : 2 : 2 로 나눈다
+# s2_split.py — clean.csv 를 Train / Valid / Test = 6 : 2 : 2 로 나눈다
 # stratify: 세 묶음의 피싱 비율이 똑같이 유지되도록 나눈다
 # 주의: test.csv 는 여기서 '쓰기'만 한다. 읽는 코드는 최종 판정 때 한 곳에서만 만든다.
 import pandas as pd

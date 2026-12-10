@@ -1,4 +1,4 @@
-# 02_clean.py — 원본을 정리해서 data/clean.csv 로 저장한다
+# s2_clean.py — 원본을 정리해서 data/clean.csv 로 저장한다
 # 여기서 하는 일은 '정해진 규칙으로 고치는 작업'뿐이라 분할 전에 해도 된다.
 # (평균·중앙값처럼 데이터에서 숫자를 배우는 작업은 하지 않는다)
 import pandas as pd

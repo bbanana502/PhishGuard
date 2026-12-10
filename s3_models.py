@@ -1,4 +1,4 @@
-# 06_models.py — 모델 6개를 Train 으로 학습하고, 모두 같은 Valid 로 채점해 scoreboard.csv 에 남긴다
+# s3_models.py — 모델 6개를 Train 으로 학습하고, 모두 같은 Valid 로 채점해 scoreboard.csv 에 남긴다
 # 모델은 '피싱일 확률'을 내고, 확률 높은 순으로 위에서 K(=343)개를 잘라 채점한다
 # 로지스틱 회귀·KNN 은 열마다 눈금을 맞추는 스케일링(StandardScaler)을 Pipeline 으로 묶는다
 #   → 스케일링 기준값(평균·표준편차)은 fit 할 때 Train 에서만 구해진다

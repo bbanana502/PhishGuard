@@ -1,4 +1,4 @@
-# 07_scoreboard_plot.py — scoreboard.csv 를 막대그래프로 그린다 (보고서 필수 그림: 순위표 막대그래프)
+# s3_scoreboard_plot.py — scoreboard.csv 를 막대그래프로 그린다 (보고서 필수 그림: 순위표 막대그래프)
 # 회색 = 기준선(모델 없이), 파란색 = 모델. 막대 옆 숫자 = 상위 K개 안 진짜 피싱 수
 import pandas as pd
 import matplotlib.pyplot as plt
