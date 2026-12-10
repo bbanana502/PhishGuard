@@ -1,4 +1,6 @@
 # s4_overfit.py — 과적합 실험: 의사결정나무의 깊이(max_depth)만 1~20 으로 바꿔 본다
+# 이 파일은 차시 폴더 안에 있으므로, 맨 위 폴더에 있는 prep.py 를 찾을 수 있게 길을 알려 준다
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 # 깊이 = 나무가 '질문'을 몇 번까지 이어서 할 수 있는지. 깊을수록 Train 을 더 자세히 외울 수 있다
 # Train 점수와 Valid 점수를 나란히 그려서, 둘이 벌어지기 시작하는 곳(= 외우기만 하는 곳)을 찾는다
 import pandas as pd

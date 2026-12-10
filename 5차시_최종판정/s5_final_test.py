@@ -1,4 +1,6 @@
 # s5_final_test.py — 최종 판정: test.csv 를 읽는 프로젝트 유일한 파일. 딱 한 번만 실행한다
+# 이 파일은 차시 폴더 안에 있으므로, 맨 위 폴더에 있는 prep.py 를 찾을 수 있게 길을 알려 준다
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 # 사용자가 '최종 판정'이라고 지시한 뒤(2026-12-08) 실행. 결과를 보고 모델을 다시 고치지 않는다
 # 모델: 사용자가 4차시에 고른 XGBoost, 3·4차시와 같은 설정, Train 으로만 학습
 import numpy as np

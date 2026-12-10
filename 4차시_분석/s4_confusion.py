@@ -1,4 +1,6 @@
 # s4_confusion.py — 최종 후보 XGBoost 의 혼동행렬 (보고서 필수 그림)
+# 이 파일은 차시 폴더 안에 있으므로, 맨 위 폴더에 있는 prep.py 를 찾을 수 있게 길을 알려 준다
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 # 혼동행렬: 실제(피싱/정상) × 예측(피싱/정상) 네 칸에 몇 개씩 들어갔는지 센 표
 #   왼쪽 그림 = 확률 0.5 이상이면 피싱이라고 부를 때
 #   오른쪽 그림 = 보안팀 방식: 확률 높은 상위 K(343)개만 피싱으로 보고 확인할 때
